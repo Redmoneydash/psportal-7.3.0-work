@@ -1,0 +1,27 @@
+# Big dumps / firmware — keep local only
+extracted/
+dump/
+out_600/
+payload_parts/
+fw_extract/
+magisk_extract/
+scripts/exfil_*.bin
+scripts/*.log
+*.apk
+*.pup
+*.jar
+tools/scrcpy/
+scripts/kernel_dump2.bin
+data_dump.bin
+area.bin
+policy.bin
+.cache/
+uart_log.txt
+androguard.db
+# build junk
+**/node_modules/
+**/build/
+**/.gradle/
+**/.cxx/
+# secrets
+*.key
